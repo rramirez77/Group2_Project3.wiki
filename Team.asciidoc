@@ -2,6 +2,22 @@ Esad Hasanovic - Write your project contributions next to your name
 
 Romano Edwin Ramirez - 
 
-Karla Villa Estrella - 
+Karla Villa Estrella
+ - Sign Up Page
+ - Login Page
+ - Firebase Authentication set up
+ - Firebase Real Time Database set up
+ - Location Tracking Permission
+ - Location Tracking 
+ - Map
+ - UI
+ - Unit Tests
 
-Andrew Zhou - 
+Andrew Zhou
+ - Database handling
+ - Data display
+ - Friends management
+ - Chat systems
+ - UI
+ - Navigation
+ - Unit Tests
