@@ -3,6 +3,7 @@ Esad Hasanovic - Write your project contributions next to your name
 Romano Edwin Ramirez - 
 
 Karla Villa Estrella
+
  - Sign Up Page
  - Login Page
  - Firebase Authentication set up
@@ -14,6 +15,7 @@ Karla Villa Estrella
  - Unit Tests
 
 Andrew Zhou
+
  - Database handling
  - Data display
  - Friends management
