@@ -1,6 +1,11 @@
 Esad Hasanovic - Write your project contributions next to your name
 
-Romano Edwin Ramirez - 
+Romano Edwin Ramirez 
+ 
+ - Step Counter (in collaboration with Esad)
+ - Redesigned Design Doc (in collaboration with Esad)
+ - Addressed questions and concerns to instructor
+ - Held regular meetings on Discord to assign tasks, discuss the progression of the project, and any roadblocks encountered
 
 Karla Villa Estrella
 
