@@ -22,7 +22,9 @@ Karla Villa Estrella
  - Location Tracking 
  - Map
  - UI
- - Unit Tests
+ - Demo Video 
+ - Wiki: Demonstration and D
+
 
 Andrew Zhou
 
