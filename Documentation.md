@@ -1,16 +1,16 @@
 ```diff
-Code Documentation
++Code Documentation
 ``` 
 
 See comments in Java classes
 ```diff
-Scrum Project Docs
++Scrum Project Docs
 ```
 ![scrumBoard](https://user-images.githubusercontent.com/70995300/166503921-cb2455a3-a3c3-431f-8789-016f0a6a2bd9.jpg)
 
 Unable to get Velocity or Burndown chart due to "no valid sprints"
 ```diff
-Communications
++Communications
 ```
 ![android_studio](https://user-images.githubusercontent.com/70995300/166504534-36ec5d97-6fb1-44ed-9f61-61f03803106b.jpg)
 ![github](https://user-images.githubusercontent.com/70995300/166504596-ac0c210c-6d43-4b74-9f42-df54fe0496eb.jpg)
