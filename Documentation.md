@@ -10,7 +10,6 @@ Unable to get Velocity or Burndown chart due to "no valid sprints"
 
 Communications
 
-Android Studio, JUnit Test Cases, Git , OpenSource GitHub Repository, ZenHub and Slack
 ![android_studio](https://user-images.githubusercontent.com/70995300/166504534-36ec5d97-6fb1-44ed-9f61-61f03803106b.jpg)
 ![github](https://user-images.githubusercontent.com/70995300/166504596-ac0c210c-6d43-4b74-9f42-df54fe0496eb.jpg)
 ![discord](https://user-images.githubusercontent.com/70995300/166504994-c401485a-9e40-4afa-a558-f8c2bb1274c0.jpg)
