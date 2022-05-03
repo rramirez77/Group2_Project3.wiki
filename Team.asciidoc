@@ -23,7 +23,8 @@ Karla Villa Estrella
  - Map
  - UI
  - Demo Video 
- - Wiki: Demonstration and D
+ - Wiki: Demonstration
+ - Wiki: Working & Testing
 
 
 Andrew Zhou
