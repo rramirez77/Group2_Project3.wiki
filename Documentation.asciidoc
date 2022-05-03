@@ -4,9 +4,8 @@ JavaDoc URL: Posting of JavaDoc code to a GithubPages site using the Javadoc you
 
 Scrum Project Docs
 
-show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various taks and who completed them
-show velocity chart
-show burndown chart
+![scrumBoard](https://user-images.githubusercontent.com/70995300/166503921-cb2455a3-a3c3-431f-8789-016f0a6a2bd9.jpg)
+
 
 Communications
 
