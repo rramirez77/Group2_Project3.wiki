@@ -10,5 +10,5 @@ Adding and Messaging Friends: Fully functional
 
 (GPS) Starting a route and tracing your path: Fully functional
 
-Step Counter: Functional but not integrated with the GPS component
+Step Counter: Functional but not integrated with the GPS or Firebase components
 
