@@ -1,4 +1,9 @@
-Esad Hasanovic - Write your project contributions next to your name
+Esad Hasanovic
+
+- Step Counter
+- Redesigned Maps UI and Home UI
+- Permission from phone to access location services
+- Add back Button functionality
 
 Romano Edwin Ramirez 
  
